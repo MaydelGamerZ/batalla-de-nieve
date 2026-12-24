@@ -37,8 +37,6 @@ El juego se abre con su propio launcher. Cuando hay una versión nueva, el botó
 
 <p align="center"><img src="img/launcher.jpg" alt="El launcher del juego" width="720"></p>
 
-¿Prefieres no instalar nada? En la página de [versiones](https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest) está también el ZIP: descomprímelo completo y abre «Batalla de nieve.exe».
-
 ## Instalar en Android
 
 1. Descarga **[BatallaDeNieve.apk](https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/BatallaDeNieve.apk)** desde el teléfono o la tableta.
