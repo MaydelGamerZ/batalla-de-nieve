@@ -1,11 +1,12 @@
 <p align="center"><img src="img/portada.jpg" alt="Niko con su lanzador de bolas de nieve frente a la plaza nevada" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/Instalar_BatallaDeNieve.exe"><img src="img/descargar_pc.png" alt="Descargar para PC" width="400"></a>
-  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/BatallaDeNieve.apk"><img src="img/descargar_android.png" alt="Descargar para Android" width="400"></a>
+  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/Instalar_BatallaDeNieve.exe"><img src="img/descargar_pc.png" alt="Descargar para PC" width="290"></a>
+  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/BatallaDeNieve_Mac.zip"><img src="img/descargar_mac.png" alt="Descargar para Mac" width="290"></a>
+  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/BatallaDeNieve.apk"><img src="img/descargar_android.png" alt="Descargar para Android" width="290"></a>
 </p>
 
-<p align="center">Gratis · En español · Windows 10 u 11 · Android 8 o más nuevo</p>
+<p align="center">Gratis · En español · Windows 10 u 11 · macOS 12 o más nuevo · Android 8 o más nuevo</p>
 
 La Nochebuena está en peligro y Niko solo tiene bolas de nieve, dulces y muy buena puntería. Recorre siete lugares nevados, junta armas cada vez más locas y enciende de nuevo la Navidad.
 
@@ -18,7 +19,7 @@ La Nochebuena está en peligro y Niko solo tiene bolas de nieve, dulces y muy bu
 - **Una aldea para explorar,** con vecinos, encargos y animales que se dejan acariciar.
 - **Duelo de nieve.** Uno contra uno por rondas, con tienda de armas.
 - **Con amigos.** Cooperativo de 2 a 4 personas en la misma red.
-- **PC y Android.** Con teclado y ratón o con pantalla táctil. También admite control, aunque todavía no se ha probado con uno real.
+- **PC, Mac y Android.** Con teclado y ratón o con pantalla táctil. También admite control, aunque todavía no se ha probado con uno real.
 
 | | |
 |---|---|
@@ -37,6 +38,17 @@ El juego se abre con su propio launcher. Cuando hay una versión nueva, el botó
 
 <p align="center"><img src="img/launcher.jpg" alt="El launcher del juego" width="720"></p>
 
+## Instalar en Mac
+
+Sirve para Mac con chip de Apple y con Intel. Se probó en una Mac virtual con chip de Apple; todavía falta probarla en una Mac de casa y en una con Intel.
+
+1. Descarga **[BatallaDeNieve_Mac.zip](https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/BatallaDeNieve_Mac.zip)** y ábrelo con doble clic para descomprimirlo.
+2. Arrastra **Batalla de nieve** a la carpeta **Aplicaciones** y ábrelo. La Mac avisará que Apple no pudo comprobarlo, porque no tiene una firma de pago. Pulsa **OK** o **Listo**, no «Mover a la papelera».
+3. Abre **Ajustes del Sistema > Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir igualmente**. Confirma con tu contraseña. Solo hace falta la primera vez.
+4. Si pregunta por la red local, acéptalo solo si vas a jugar con amigos.
+
+En Mac las actualizaciones se bajan a mano desde esta página.
+
 ## Instalar en Android
 
 1. Descarga **[BatallaDeNieve.apk](https://github.com/MaydelGamerZ/batalla-de-nieve/releases/latest/download/BatallaDeNieve.apk)** desde el teléfono o la tableta.
@@ -47,7 +59,7 @@ En Android las actualizaciones se bajan a mano desde esta página.
 
 <p align="center"><img src="img/tactil.jpg" alt="Controles táctiles" width="720"></p>
 
-## Controles en PC
+## Controles en PC y Mac
 
 | Tecla | Acción | Tecla | Acción |
 |---|---|---|---|
@@ -69,11 +81,11 @@ El Duelo ya se jugó entre una PC y una tableta. El cooperativo solo se ha proba
 
 ## Requisitos
 
-| | PC | Android |
-|---|---|---|
-| Sistema | Windows 10 u 11 de 64 bits | Android 8.0 o más nuevo, 64 bits |
-| Espacio | 2 GB libres | 1 GB libre |
-| Probado en | Intel i5-10300H, 24 GB de memoria, RTX 2060 Max-Q | Lenovo TB370FU con Android 15, entre 39 y 57 cuadros por segundo |
+| | PC | Mac | Android |
+|---|---|---|---|
+| Sistema | Windows 10 u 11 de 64 bits | macOS 12 o más nuevo, Apple o Intel | Android 8.0 o más nuevo, 64 bits |
+| Espacio | 2 GB libres | 2 GB libres | 1 GB libre |
+| Probado en | Intel i5-10300H, 24 GB de memoria, RTX 2060 Max-Q | Mac virtual con M2 Pro y macOS 15 | Lenovo TB370FU con Android 15, entre 39 y 57 cuadros por segundo |
 
 ## Créditos
 
