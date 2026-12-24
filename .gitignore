@@ -1,0 +1,5 @@
+# Solo la portada: el juego va en Releases
+*.exe
+*.zip
+*.apk
+*.gz
